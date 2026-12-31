@@ -1,0 +1,17 @@
+id = "lengbumo.python-all-navigation"
+name = "Python __all__ Navigation"
+version = "0.1.0"
+description = "Go to definition from names written as strings in a Python module's __all__."
+authors = ["lengbumo"]
+homepage = "https://github.com/Lengbumo/openidea-py-all-nav"
+license = "MIT"
+categories = ["languages"]
+engines.openidea = "^1.27"
+wasm = "dist/plugin.wasm"
+
+[capabilities]
+required = ["project.read"]
+
+[[contributes.providers]]
+kinds = ["definition"]
+languages = ["python"]
